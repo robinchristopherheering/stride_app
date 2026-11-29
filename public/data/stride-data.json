@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastSync": "2026-11-04T00:44:05.053161Z",
+    "lastSync": "2026-11-29T22:46:09.913796Z",
     "programStart": "2026-01-05",
-    "currentWeek": 44,
+    "currentWeek": 47,
     "currentPhase": 3,
     "startWeight": 80.5,
     "targetWeight": 63.0
@@ -112,7 +112,7 @@
     "pctLost": 0.0
   },
   "runningAverages": {
-    "calories": 1475,
+    "calories": 1472,
     "protein": 183,
     "carbs": 104,
     "fat": 36,
@@ -695,6 +695,22 @@
       "calFlag": "Low",
       "fiberFlag": "Low",
       "daysLogged": 1
+    },
+    {
+      "week": 47,
+      "phase": 3,
+      "cal": 1278,
+      "protein": 118,
+      "carbs": 80,
+      "fat": 37,
+      "fiber": 10,
+      "sugar": 30,
+      "steps": null,
+      "compliance": 69,
+      "flatStomach": 65,
+      "calFlag": "Low",
+      "fiberFlag": "Low",
+      "daysLogged": 2
     }
   ],
   "daily": [
@@ -4837,6 +4853,44 @@
       "gym": false,
       "compliance": 29,
       "flatStomach": 24,
+      "calFlag": "Low",
+      "fiberFlag": "Low"
+    },
+    {
+      "date": "2026-11-28",
+      "day": "Sat",
+      "week": 47,
+      "phase": 3,
+      "calories": 1324,
+      "protein": 67,
+      "carbs": 84,
+      "fat": 41,
+      "fiber": 6.9,
+      "sugar": 20,
+      "steps": null,
+      "sleep": null,
+      "gym": false,
+      "compliance": 65,
+      "flatStomach": 61,
+      "calFlag": "Low",
+      "fiberFlag": "Low"
+    },
+    {
+      "date": "2026-11-29",
+      "day": "Sun",
+      "week": 47,
+      "phase": 3,
+      "calories": 1231,
+      "protein": 168,
+      "carbs": 76,
+      "fat": 33,
+      "fiber": 13.8,
+      "sugar": 39,
+      "steps": null,
+      "sleep": null,
+      "gym": false,
+      "compliance": 73,
+      "flatStomach": 69,
       "calFlag": "Low",
       "fiberFlag": "Low"
     }
